@@ -13,7 +13,7 @@
 - 🐧 Arch Linux power user — comfortable deep in system-level configuration
 - 🤖 Experimenting with **AI-assisted dev workflows** (Ollama, Claude Code, GitHub Copilot)
 - 🌍 Based in the **Netherlands**
-- 🚴 Running ultras when not at the keyboard
+- 🏃 Running ultras when not at the keyboard
 
 ---
 
