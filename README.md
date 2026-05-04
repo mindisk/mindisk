@@ -23,9 +23,25 @@
 
 ### 🛠️ Tech Stack
 
+#### Languages
 <p>
-  <img src="https://skillicons.dev/icons?i=cs,go,py,js,php,java,dotnet,rabbitmq,redis,elasticsearch,postgres,mysql,linux,git,docker,postman,grafana" />
+  <img src="https://skillicons.dev/icons?i=cs,go,py,js,php,java" />
+</p>
+
+#### Frameworks & Platforms
+<p>
+  <img src="https://skillicons.dev/icons?i=dotnet,rabbitmq,redis,elasticsearch" />
+</p>
+
+#### Databases
+<p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" alt="MSSQL" width="48" height="48"/>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql" />
+</p>
+
+#### Tools & Infrastructure
+<p>
+  <img src="https://skillicons.dev/icons?i=linux,git,docker,postman,grafana" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kibana/kibana-original.svg" alt="Kibana" width="48" height="48"/>
 </p>
 
